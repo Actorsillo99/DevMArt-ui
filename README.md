@@ -1,4 +1,4 @@
-# 🛒 DEVMART UI | by Wilson Estrada and Juana Solano
+# 🛒 DEVMART UI 
 
 A modern React-based web application built with TypeScript, designed as the front-end for a real-time e-commerce platform.
 
